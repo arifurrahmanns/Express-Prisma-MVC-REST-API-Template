@@ -42,8 +42,8 @@ project/
 
 1. **Clone the repository**  
    ```bash
-   git clone https://github.com/your-username/your-repo.git
-   cd your-repo
+   git clone git@github.com:arifurrahmanns/Express-Prisma-MVC-REST-API-Template.git
+   cd Express-Prisma-MVC-REST-API-Template
    ```
 
 2. **Install dependencies**  
