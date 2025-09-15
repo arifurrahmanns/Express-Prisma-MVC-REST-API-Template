@@ -1,0 +1,38 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build output
+dist/
+build/
+
+# Environment variables
+.env
+
+# Prisma
+prisma/dev.db
+prisma/migrations/**/migration.sql
+.prisma/
+
+# Logs
+logs/
+*.log
+*.log.*
+pids/
+*.pid
+*.seed.ts
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Optional: TypeScript cache
+*.tsbuildinfo
